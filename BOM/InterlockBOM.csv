@@ -1,0 +1,29 @@
+﻿Description,Manufacturer,Part,Vendor,Vendor part number,Unit price ,Quantity
+Solid-state DC relay,LM YN,LM YN 1-Channel Solid State Relay Module,Amazon,B072Z628LP,10.99,1
+AC female terminals,FILSHU,"2PCS 15A 125V AC Panel Mount Outlet Industrial Plug Female Connectors Adapter with 14AWG Connection line,3 Pins US Power Socket Plug Panel",Amazon,B09V27W6H6,9.29,4
+Arduino Uno,Arduino,UNO,Amazon,Arduino Uno REV3 [A000066],29,1
+Small AC fan,Qirssyn,EC Axial Computer Fan with AC Plug 60mm x 25mm Small AC 110V - 240V Dual Ball for Small Camper Refrigerator Projector Breaker Box Modem Stereo Receiver Cooling,Amazon,B0BG73WYCZ,14.99,2
+Cable tie adhesive mounts,Rythcraft Store,"140 Pack 3/4"" Zip Tie Adhesive Mounts Self Adhesive Cable Base Holders with Multi-Purpose Tie wire clips with screw hole,Anchor stick on wire holder,Black",Amazon,B08RMS5H25,12.99,1
+USB-B panel mount,Adafruit Industries LLC,907,Digikey,1528-1570-ND,3.95,1
+DC barrel jack female adapter,SparkFun Electronics,PRT-10288,Digikey,1568-1510-ND,3.5,1
+IC AND gate,Texas Instruments,CD74AC08E,Digikey,296-32942-5-ND,0.75,2
+Box,Bud Industries,HC-14099,Digikey,377-1238-ND,98.05,1
+AC male terminals,SCHURTER Inc.,6100.33,Digikey,486-1003-ND,1.12,8
+AC wire red AWG14,Alpha Wire,541419 BK005,Digikey,A541419B-100-ND,46,1
+AC wire green AWG14,Alpha Wire,541419 GR005,Digikey,A541419G-100-ND,46,1
+AC wire red AWG14,Alpha Wire,541419 RD005,Digikey,A541419R-100-ND,46,1
+Solid-state AC relays,Sensata-Crydom,CWD2425-10,Digikey,CC1542-ND,64.25,8
+Ring terminal (-) on the AC end,Molex,190730073,Digikey,WM14229TR-ND,0.27,8
+Ring terminal (+) on the DC end,Molex,190700040,Digikey,WM18273-ND,0.19,8
+Ring terminal (+) on the AC end,Molex,190580041,Digikey,WM22930-ND,0.54,8
+Ring terminal (-) on the DC end,Molex,190730012,Digikey,WM6969TR-ND,0.46,8
+(Non)-insulated BNC connectors,Amphenol RF,31-221,Digikey,ARF1064-ND,4.93,8
+1k pull-down resistor,YAGEO,CFR-25JB-52-1K,Digikey,1.0KQBK-ND,0.1,8
+6''x12'' aluminum sheet 1/4'' thick,,,McMaster,8975K437,21.65,1
+All metal flow switch,,,McMaster,4960K25,321.53,1
+Tube OD 1/2'' push-to-connect tube fitting,,,McMaster,51235K117,3.65,2
+Check valve 1/2'' tube OD,,,McMaster,3208K31,14.86,1
+Side panel for mounting fans,,,Custom,,,2
+Aluminum board for mounting relays,,,Custom,,,1
+
+
